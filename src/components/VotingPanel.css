@@ -1,0 +1,78 @@
+.voting-panel {
+  position: relative;
+  cursor: pointer;
+}
+
+.voting-label {
+  font-size: 0.9rem;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  padding: 6px 4px;
+}
+
+.voting-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding-top: 6px;
+  min-width: 220px;
+  z-index: 20;
+}
+
+.voting-dropdown-inner {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 8px;
+  padding: 6px 0;
+}
+
+.voting-dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.voting-dropdown li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (hover: hover) {
+  .voting-dropdown li:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.voting-dropdown li:active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.suggestion-votes {
+  opacity: 0.5;
+  margin-left: 12px;
+}
+
+.voting-dropdown form {
+  padding: 6px 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.voting-dropdown input {
+  width: 100%;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+.voting-dropdown input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}

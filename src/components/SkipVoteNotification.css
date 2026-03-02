@@ -1,0 +1,78 @@
+.skip-vote-notification {
+  position: fixed;
+  bottom: 56px;
+  right: 16px;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 14px 18px;
+  z-index: 20;
+  min-width: 200px;
+  animation: slide-in-right 0.25s ease-out;
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.skip-vote-header {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.skip-vote-counts {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.skip-vote-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.skip-vote-buttons button {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (hover: hover) {
+  .skip-vote-buttons button:hover {
+    opacity: 0.85;
+  }
+}
+
+.skip-vote-buttons button:active {
+  opacity: 0.75;
+}
+
+.skip-vote-yes {
+  background: rgba(76, 175, 80, 0.7);
+  color: #fff;
+}
+
+.skip-vote-no {
+  background: rgba(244, 67, 54, 0.7);
+  color: #fff;
+}
+
+.skip-vote-voted {
+  font-size: 0.8rem;
+  opacity: 0.6;
+  font-style: italic;
+}
