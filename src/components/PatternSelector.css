@@ -1,0 +1,70 @@
+.pattern-selector {
+  position: relative;
+}
+
+.pattern-selector-label {
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 6px 10px;
+  border-radius: 4px;
+  user-select: none;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (hover: hover) {
+  .pattern-selector-label:hover {
+    color: #fff;
+  }
+}
+
+.pattern-selector-label:active {
+  color: #fff;
+}
+
+.pattern-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding-top: 6px;
+  min-width: 200px;
+  z-index: 20;
+}
+
+.pattern-dropdown-inner {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 8px;
+  padding: 6px 0;
+}
+
+.pattern-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  transition: background 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (hover: hover) {
+  .pattern-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.pattern-item:active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.pattern-check {
+  width: 16px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: rgba(0, 255, 200, 0.9);
+}
